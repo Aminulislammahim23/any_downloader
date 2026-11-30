@@ -1,0 +1,9 @@
+# yt-dlp needs REGULAR updates: YouTube and Instagram change often and old
+# versions simply stop working. See "Updating yt-dlp" in the root README.
+# [default]   networking helpers + yt-dlp-ejs (YouTube JS challenge scripts)
+# [curl-cffi] browser TLS impersonation
+# [deno]      JavaScript runtime required for YouTube
+yt-dlp[default,curl-cffi,deno]==2026.11.23
+fastapi==0.165.0
+uvicorn==0.55.0
+httpx==0.29.0
