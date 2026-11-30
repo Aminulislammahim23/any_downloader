@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Downloads</title>
+<link rel="stylesheet" href="ui.css">
+<script type="module" src="downloads.js"></script>
+</head>
+<body>
+<main class="page">
+  <h1>Downloads</h1>
+  <div class="row tabs" id="tabs">
+    <button data-tab="all" aria-pressed="true">All</button>
+    <button data-tab="active" aria-pressed="false">Active</button>
+    <button data-tab="done" aria-pressed="false">Finished</button>
+    <button data-tab="failed" aria-pressed="false">Failed</button>
+    <span class="grow"></span>
+    <button id="clear">Clear finished</button>
+  </div>
+  <p id="message" class="error" role="alert"></p>
+  <div id="list"></div>
+</main>
+</body>
+</html>

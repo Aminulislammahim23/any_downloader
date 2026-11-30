@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Any Downloader settings</title>
+<link rel="stylesheet" href="ui.css">
+<script type="module" src="options.js"></script>
+</head>
+<body>
+<main class="page">
+  <h1>Settings</h1>
+  <form id="form">
+    <div class="field">
+      <label for="server">Server address</label>
+      <input id="server" type="url" required>
+      <p class="small muted">Where your Any Downloader backend runs. Links you choose are sent there.</p>
+    </div>
+    <div class="field">
+      <label class="check"><input id="button" type="checkbox"> Show the download button on videos</label>
+    </div>
+    <div class="field row">
+      <button class="primary">Save</button>
+      <span id="status" role="status"></span>
+    </div>
+  </form>
+</main>
+</body>
+</html>

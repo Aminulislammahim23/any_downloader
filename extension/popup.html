@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Any Downloader</title>
+<link rel="stylesheet" href="ui.css">
+<script type="module" src="popup.js"></script>
+</head>
+<body class="popup">
+<header class="row">
+  <h1>Any Downloader</h1>
+  <span class="row">
+    <button id="downloads">Downloads</button>
+    <button id="settings">Settings</button>
+  </span>
+</header>
+<form id="form" class="row">
+  <input id="url" type="url" class="grow" aria-label="Video link" placeholder="YouTube or Instagram link" required>
+  <button class="primary">Get</button>
+</form>
+<section id="result" aria-live="polite"></section>
+<section id="media" hidden>
+  <h2>Media files on this page</h2>
+  <ul id="media-list" class="list"></ul>
+</section>
+</body>
+</html>

@@ -49,6 +49,22 @@ cd frontend && npm run lint && npx tsc --noEmit
 The download tests run real ffmpeg against a fake CDN. They need no network and are skipped if
 ffmpeg is missing.
 
+## Chrome extension
+
+`extension/` is a Manifest V3 extension with no build step. It needs a running backend for YouTube
+and Instagram.
+
+1. Open `chrome://extensions` and turn on **Developer mode**.
+2. Click **Load unpacked** and choose the `extension` folder.
+3. If the backend isn't on `http://localhost:8000`, set its address in the extension's settings.
+
+It adds a Download button to videos, lists direct media files found on any page, adds right-click
+entries, and has a download list with a queue. `extension/sites.js` mirrors `backend/app/urls.py`;
+change them together.
+
+It doesn't download adaptive streams (HLS/DASH) from other sites, and doesn't split files into
+parallel connections.
+
 ## Instagram cookies
 
 Some public posts work without a login, but Instagram refuses many anonymous requests. To supply a
